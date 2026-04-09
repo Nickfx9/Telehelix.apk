@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ocean blue background for launcher adaptive icon -->
+    <color name="ocean_background">#0E6FFF</color>
+	<color name="ic_launcher_background">#0E6FFF</color>
+</resources>

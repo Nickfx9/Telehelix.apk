@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "471218709027",
+    "firebase_url": "https://workshop-genai-477501-default-rtdb.firebaseio.com",
+    "project_id": "workshop-genai-477501",
+    "storage_bucket": "workshop-genai-477501.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471218709027:android:7966683feb061df27a0796",
+        "android_client_info": {
+          "package_name": "com.example.afya_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpaSZDMwmaEmeCMFovoC7f4EhVbtIV73o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
